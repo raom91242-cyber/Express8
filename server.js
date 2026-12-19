@@ -6,9 +6,9 @@ const cart = require('./router/cartRoutes')
 
 const app = express();
 
-app.use('/users', user);
-app.use('/products', product)
-app.use('/cart', cart)
+app.use('/api/users', user);
+app.use('/api/products', product)
+app.use('/api/cart', cart)
 
 app.listen(4000, () => {
     console.log("Server is running on port 3000");
